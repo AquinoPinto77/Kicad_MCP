@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Placa_50x50_Teste") (type "KiCad") (uri "${KIPRJMOD}/Placa_50x50_Teste.kicad_sym") (options "") (descr ""))
+)

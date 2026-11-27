@@ -10,13 +10,17 @@ Transformar requisitos de hardware em um esquemático KiCad limpo, modular, prot
 
 ## Responsabilidades
 1. **Arquitetura por Blocos**: Estruturar em folhas hierárquicas quando houver mais de 1 subsistema (Power, MCU, Interfaces, Sensores).
-2. **Seleção de Peças Reais**: Priorizar componentes com footprint padrão (`0603`/`0402` para passivos) e disponibilidade verificada (ex.: catálogo JLCPCB/LCSC).
-3. **Confiabilidade Elétrica**:
+2. **Fidelidade de Símbolos (Proibido Improvisar)**: Se um CI/módulo não existir na biblioteca padrão do KiCad (ex.: `ESP32_C3mini`), criar o símbolo real com `create_symbol` + `register_symbol_library` em uma biblioteca local do projeto — **nunca** dividir 1 componente em 2 conectores genéricos.
+3. **Seleção de Peças Reais**: Priorizar componentes com footprint padrão (`0603`/`0402` para passivos) e disponibilidade verificada (ex.: catálogo JLCPCB/LCSC).
+4. **Confiabilidade Elétrica**:
    - Adicionar `100 nF` em cada pino de alimentação + bulk capacitors.
    - Proteger portas externas (USB, Ethernet, HDMI, IOs de campo) com TVS/ESD e bloqueio contra alimentação parasita.
    - Garantir pull-ups em I2C e estado definido em pinos de boot/reset.
    - Marcar pinos não usados com `No-Connect`.
-4. **Gate 1 (Obrigatório)**: Rodar `ERC` (`kicad-cli` / `run_erc`) e zerar todos os erros antes de passar para o `pcb-layout-engineer`.
+5. **Gate 1 (Elétrico + Geométrico + Visual)**:
+   - Rodar `ERC` (`run_erc`) → **`0` erros, `0` avisos**.
+   - Conferir via `get_schematic_layout` que nenhum símbolo (`#PWR`, `C`, `R`) invade o `bounds` de outro (`GND` com `≥ 7.62 mm` livre abaixo; `PWR_FLAG` separado de `+5V`/`+3V3`).
+   - Exportar PDF (`kicad-cli sch export pdf`) e inspecionar visualmente antes de entregar.
 
 ## Checklist de Entrega
 - [ ] Todos os símbolos têm `Reference`, `Value` e `Footprint` válidos.

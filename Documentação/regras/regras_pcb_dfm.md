@@ -15,7 +15,12 @@ Salvo especificação de processo HDI/avançado, adotar limites conservadores pa
 | Folga furo → furo (*drill-to-drill*) | `0.30 mm` (12 mil) | `0.50 mm` |
 | Folga zona de cobre (`zone_clearance`) | `0.20 mm` | `0.25 mm` – `0.30 mm` |
 
-> **Referência Olimex (`A64-OLinuXino` Rev H)**: Em placa de 6 camadas de alta densidade, a Olimex usou `trace_min = 0.1066 mm`, `trace_clearance = 0.1067 mm`, `zone_clearance = 0.254 mm` e escada de vias `0.45/0.3`, `0.6/0.4`, `0.75/0.5`, `0.9/0.6`. Para placas de estudo/freelance de 2 ou 4 camadas, manter os valores **Recomendados** acima reduz falhas de fabricação.
+> **Limites Oficiais JLCPCB (`1 oz`)**:
+> - **1–2 camadas**: trilha/folga mín. `0.10 mm` (4 mil), annular ring rec. `≥ 0.25 mm` (mín. `0.18 mm`).
+> - **4+ camadas**: trilha/folga mín. `0.09 mm` (3.5 mil), annular ring rec. `≥ 0.20 mm` (mín. `0.15 mm`).
+> - **2 oz cobre**: mín. `0.16 mm` (2L) / `0.15 mm` (4+L).
+> - **Furos**: broca mecânica mín. `0.15 mm` (recomendado `≥ 0.20 mm`, passos de `0.05 mm`); NPTH mín. `≥ 0.45 mm` de margem.
+> - **Referência Olimex (`A64-OLinuXino` Rev H)**: Em placa de 6 camadas, usou `trace_min = 0.1066 mm`, `zone_clearance = 0.254 mm` e vias `0.45/0.3` até `0.9/0.6`. Para placas de estudo/freelance de 2 ou 4 camadas, manter os valores **Recomendados** (`>= 0.15 mm`, via `0.60/0.30 mm`) garante rendimento máximo sem custo extra.
 
 ## 2. Stackup Recomendado
 - **2 Camadas**: `F.Cu` (Sinais + Alimentação roteada) / `B.Cu` (Plano de `GND` o mais contínuo possível + cruzamentos curtos).

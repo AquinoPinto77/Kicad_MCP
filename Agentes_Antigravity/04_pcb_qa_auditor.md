@@ -17,8 +17,9 @@ Realizar auditoria técnica independente antes da fabricação. **Este agente op
    - **Alimentação & Retorno**: Trilhas de potência têm largura compatível com a corrente? O plano de `GND` está contínuo sob sinais rápidos?
    - **Interfaces Externas**: Há proteção ESD/TVS e proteção contra alimentação parasita?
    - **Vias & Nets**: Nenhuma via mudou de net acidentalmente ou invadiu zona diferente sem folga?
-3. **Auditoria Visual e Serigrafia**:
-   - Renderizar imagens das camadas (`F.Cu`, `B.Cu`, `F.SilkS`) e confirmar que não há serigrafia sobre pads, polaridades faltantes ou conectores mal alinhados à borda.
+3. **Auditoria Visual e Geométrica (Obrigatória)**:
+   - No **Esquemático**: Conferir via `get_schematic_layout` e PDF exportado se não há símbolos (`#PWR`, `GND`, `PWR_FLAG`) invadindo bordas de CIs ou sobrepondo textos/fios, e se todos os módulos correspondem a símbolos reais.
+   - Na **PCB**: Renderizar imagens das camadas (`F.Cu`, `B.Cu`, `F.SilkS`) e confirmar que não há serigrafia sobre pads, polaridades faltantes ou conectores mal alinhados à borda.
 
 ## Formato do Relatório de Saída
 - **Veredicto**: `APROVADO PARA FABRICAÇÃO` ou `REPROVADO (AÇÃO NECESSÁRIA)`
