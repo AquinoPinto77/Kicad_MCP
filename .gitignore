@@ -1,0 +1,18 @@
+# Repositórios de terceiros e binários pesados (recriados via baixar_dependencias.ps1)
+Projetos_Exemplos_IA/
+Repositorios GITHUB/
+
+# Arquivos temporários, locks e backups do KiCad
+*-backups/
+_autosave-*
+*.kicad_prl
+*.lck
+~*.lck
+*.bak
+*.bck
+fp-info-cache
+
+# Arquivos do sistema / Windows
+Thumbs.db
+desktop.ini
+.DS_Store
