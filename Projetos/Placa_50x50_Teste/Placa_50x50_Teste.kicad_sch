@@ -3140,29 +3140,9 @@
 		(uuid "b92b3178-b5ea-4559-adf3-c8afa0bb8477")
 	)
 	(junction
-		(at 119.38 158.75)
-		(diameter 0)
-		(uuid "081ff306-e133-4c46-9cd3-8e8b6faeebfa")
-	)
-	(junction
-		(at 165.1 50.8)
-		(diameter 0)
-		(uuid "1de58583-465d-4fb1-b252-7caccaaf9e57")
-	)
-	(junction
-		(at 241.3 71.12)
-		(diameter 0)
-		(uuid "5f5e049a-b686-45d7-800d-edad2becb34c")
-	)
-	(junction
 		(at 241.3 73.66)
 		(diameter 0)
 		(uuid "e8a0d69f-74da-44dc-87df-55aa5ab225fd")
-	)
-	(junction
-		(at 241.3 134.62)
-		(diameter 0)
-		(uuid "a9debde8-2c21-4147-bcf3-2329d7287966")
 	)
 	(junction
 		(at 241.3 137.16)
@@ -3179,6 +3159,16 @@
 		(diameter 0)
 		(uuid "bfa3a3a8-5989-4698-bb39-f8b2643c168e")
 	)
+	(junction
+		(at 242.57 53.34)
+		(diameter 0)
+		(uuid "015880a5-c96e-4890-aaa1-4125cc9e8793")
+	)
+	(junction
+		(at 242.57 116.84)
+		(diameter 0)
+		(uuid "01e288e2-dcd8-4f71-83ce-76ce64652611")
+	)
 	(no_connect
 		(at 144.78 101.6)
 		(uuid "772d6f0d-e688-45e1-8f01-9576ce05fd11")
@@ -3190,14 +3180,6 @@
 	(no_connect
 		(at 185.42 91.44)
 		(uuid "a6620e27-53f1-41ff-aeaa-c6d312c4ad41")
-	)
-	(no_connect
-		(at 246.38 55.88)
-		(uuid "ca20f576-c36c-450e-b311-35c8cafa9146")
-	)
-	(no_connect
-		(at 246.38 119.38)
-		(uuid "9a57ce6d-615f-4843-9ad4-5b36f29aeb26")
 	)
 	(no_connect
 		(at 246.38 124.46)
@@ -3250,6 +3232,22 @@
 	(no_connect
 		(at 76.2 148.59)
 		(uuid "29078549-fd6f-42d4-9387-ca9c71ca5da1")
+	)
+	(no_connect
+		(at 246.38 68.58)
+		(uuid "2971505a-70be-4e4a-962f-e0788870496b")
+	)
+	(no_connect
+		(at 246.38 132.08)
+		(uuid "340cea05-803a-4c57-87dd-32531b961c1a")
+	)
+	(no_connect
+		(at 144.78 91.44)
+		(uuid "63b7d7ea-535e-4b2d-a7a7-2cc2a588ddfe")
+	)
+	(no_connect
+		(at 76.2 135.89)
+		(uuid "58fafadc-9c2c-4d82-bec3-33bfccde8aa4")
 	)
 	(wire
 		(pts
@@ -3428,13 +3426,6 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 68.58)
-			(xy 241.3 68.58)
-		)
-		(uuid "000dd648-33ed-4c2c-bd13-84223bfaac9b")
-	)
-	(wire
-		(pts
 			(xy 246.38 71.12)
 			(xy 241.3 71.12)
 		)
@@ -3449,24 +3440,10 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 68.58)
-			(xy 241.3 76.2)
-		)
-		(uuid "36fc62eb-0378-411b-aaad-26baccb6b516")
-	)
-	(wire
-		(pts
 			(xy 246.38 116.84)
 			(xy 238.76 116.84)
 		)
 		(uuid "ee035125-bb9f-45e6-9367-94fe0db80220")
-	)
-	(wire
-		(pts
-			(xy 246.38 132.08)
-			(xy 241.3 132.08)
-		)
-		(uuid "3a807dcf-9303-4f1e-b583-af6a6dd78f9c")
 	)
 	(wire
 		(pts
@@ -3481,13 +3458,6 @@
 			(xy 241.3 137.16)
 		)
 		(uuid "55045eb4-ce65-400d-93ba-b2c17d056a54")
-	)
-	(wire
-		(pts
-			(xy 241.3 132.08)
-			(xy 241.3 139.7)
-		)
-		(uuid "bdefc8e5-fe10-4877-8b77-2e6818362e0a")
 	)
 	(wire
 		(pts
@@ -3575,20 +3545,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 91.44)
-			(xy 139.7 91.44)
-		)
-		(uuid "953a2c82-7cef-482e-b108-8bf67aef1d54")
-	)
-	(wire
-		(pts
-			(xy 139.7 91.44)
-			(xy 139.7 81.28)
-		)
-		(uuid "a1821e0d-383e-47ff-a4d3-6da9130848a3")
-	)
-	(wire
-		(pts
 			(xy 185.42 86.36)
 			(xy 190.5 86.36)
 		)
@@ -3652,34 +3608,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 135.89)
-			(xy 81.28 135.89)
-		)
-		(uuid "040913f7-ef55-47c9-bfc3-ab2c3cfe0a50")
-	)
-	(wire
-		(pts
-			(xy 81.28 135.89)
-			(xy 81.28 147.32)
-		)
-		(uuid "cd07289a-8981-4de9-9809-a62b2e9cfdc3")
-	)
-	(wire
-		(pts
-			(xy 81.28 147.32)
-			(xy 83.82 147.32)
-		)
-		(uuid "b07bb1f2-6969-4069-b2a3-edda6427c256")
-	)
-	(wire
-		(pts
-			(xy 83.82 147.32)
-			(xy 83.82 144.78)
-		)
-		(uuid "efbbe0c5-40a4-4e7e-9a97-cfd666f1ae4e")
-	)
-	(wire
-		(pts
 			(xy 165.1 58.42)
 			(xy 165.1 38.1)
 		)
@@ -3712,6 +3640,48 @@
 			(xy 45.72 148.59)
 		)
 		(uuid "2e9fd042-b9c4-4fa5-aded-131cbfbdf995")
+	)
+	(wire
+		(pts
+			(xy 241.3 71.12)
+			(xy 241.3 76.2)
+		)
+		(uuid "df71234f-a1cd-40c8-b962-d150dcad3f0a")
+	)
+	(wire
+		(pts
+			(xy 241.3 134.62)
+			(xy 241.3 139.7)
+		)
+		(uuid "0d55a403-3b98-4e46-be64-754651848ae7")
+	)
+	(wire
+		(pts
+			(xy 246.38 55.88)
+			(xy 242.57 55.88)
+		)
+		(uuid "cc86133c-68e1-4834-b205-722dfd998364")
+	)
+	(wire
+		(pts
+			(xy 242.57 55.88)
+			(xy 242.57 53.34)
+		)
+		(uuid "03bef956-7330-4199-98a9-239a5356a481")
+	)
+	(wire
+		(pts
+			(xy 246.38 119.38)
+			(xy 242.57 119.38)
+		)
+		(uuid "2fec651f-1acd-481c-81cb-7d28e514bad4")
+	)
+	(wire
+		(pts
+			(xy 242.57 119.38)
+			(xy 242.57 116.84)
+		)
+		(uuid "69891b2a-8f0e-4093-8e5e-fa613c7546c1")
 	)
 	(label "TXD_TTL"
 		(at 139.7 96.52 180)
@@ -4894,67 +4864,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 218.44 82.55 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "5e7e3315-b0c6-4598-916c-2f7a29b5ea2a")
-		(property "Reference" "#PWR10"
-			(at 218.44 86.36 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 218.44 78.994 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 218.44 82.55 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Placa_50x50_Teste"
-				(path "/68a01da4-ebf4-4fb2-adbf-652c88784d25"
-					(reference "#PWR10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 238.76 53.34 90)
 		(unit 1)
@@ -5260,67 +5169,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 139.7 81.28 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "6bec8dc8-067a-4210-9a64-e5ed47813654")
-		(property "Reference" "#PWR09"
-			(at 139.7 87.63 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 139.7 85.09 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 139.7 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 139.7 81.28 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Placa_50x50_Teste"
-				(path "/68a01da4-ebf4-4fb2-adbf-652c88784d25"
-					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 194.31 86.36 90)
 		(unit 1)
@@ -5589,7 +5437,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_2x08_P2.54mm_Vertical"
+		(property "Footprint" "Placa_50x50_Teste:ESP32_C3_SuperMini"
 			(at 63.5 139.7 0)
 			(hide yes)
 			(effects
@@ -5810,67 +5658,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 83.82 144.78 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "fe20a19f-91a7-4f8a-b893-a0456d031e87")
-		(property "Reference" "#PWR03"
-			(at 83.82 148.59 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 83.82 141.224 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 83.82 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 83.82 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 83.82 144.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Placa_50x50_Teste"
-				(path "/68a01da4-ebf4-4fb2-adbf-652c88784d25"
-					(reference "#PWR03")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 175.26 44.45 0)
 		(unit 1)
@@ -5933,67 +5720,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 165.1 38.1 0)
-		(unit 1)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "f5cd0504-3a6e-45cc-ab91-5a5eaa9be311")
-		(property "Reference" "#PWR06"
-			(at 165.1 41.91 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 165.1 34.544 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 165.1 38.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 165.1 38.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 165.1 38.1 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "Placa_50x50_Teste"
-				(path "/68a01da4-ebf4-4fb2-adbf-652c88784d25"
-					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 175.26 52.07 0)
 		(unit 1)
@@ -6049,6 +5775,128 @@
 			(project "Placa_50x50_Teste"
 				(path "/68a01da4-ebf4-4fb2-adbf-652c88784d25"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 165.1 38.1 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0dd2c099-88c8-469b-90e9-9f930ddd8dc3")
+		(property "Reference" "#PWR06"
+			(at 165.1 41.91 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 165.1 34.544 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 165.1 38.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Placa_50x50_Teste"
+				(path "/68a01da4-ebf4-4fb2-adbf-652c88784d25"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 218.44 82.55 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "afc75bb7-9735-48fb-ae65-0357df006c24")
+		(property "Reference" "#PWR10"
+			(at 218.44 86.36 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 218.44 78.994 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 218.44 82.55 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "Placa_50x50_Teste"
+				(path "/68a01da4-ebf4-4fb2-adbf-652c88784d25"
+					(reference "#PWR10")
 					(unit 1)
 				)
 			)

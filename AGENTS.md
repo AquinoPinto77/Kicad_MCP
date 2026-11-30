@@ -15,7 +15,7 @@ Antes de criar ou editar qualquer esquemático ou PCB, consulte e siga:
 
 ## 2. Agentes Especialistas (`Agentes_Antigravity/`)
 Execute cada projeto respeitando os papéis e gates em `Agentes_Antigravity/`:
-- `01_schematic_architect.md` → Gate 1: `ERC = 0` + revisão visual obrigatória
+- `01_schematic_architect.md` → Gate 1: `ERC = 0` + `scripts/auditar_esquematico.py` + revisão visual obrigatória
 - `02_pcb_layout_engineer.md` → Sync + Borda + Stackup + Net Classes + Placement
 - `03_pcb_router_engineer.md` → Roteamento crítico + Zonas GND
 - `04_pcb_qa_auditor.md` → Auditoria independente (modo somente leitura) → Gate 2: `DRC = 0`
@@ -29,7 +29,8 @@ Execute cada projeto respeitando os papéis e gates em `Agentes_Antigravity/`:
 - `OLINUXINO-master/HARDWARE/` (A64-OLinuXino 6 camadas, LCD-DRIVER 2 camadas)
 
 ## 4. Ferramentas Ativas
-- **MCP Principal**: `konnect` (`C:\KICAD_ANTYGRAVITY\Repositorios GITHUB\Konnect-EDA\bin\konnect.exe`)
+- **MCP Principal (EDA & Layout)**: `konnect` (`C:\KICAD_ANTYGRAVITY\Repositorios GITHUB\Konnect-EDA\bin\konnect.exe`)
+- **MCP de Componentes & Estoque**: `pcbparts` (`https://pcbparts.dev/mcp` / `Averyy/pcbparts-mcp`) para busca paramétrica JLCPCB, cotação, pinouts e circuitos de referência
 - **KiCad CLI**: `C:\Program Files\KiCad\10.0\bin\kicad-cli.exe` (`10.0.8`)
 - **Skills Instaladas**: `C:\Users\Stone\.agents\skills\` (`konnect`, `kicad-schematic`, `kicad-pcb`, `kicad-manufacture`, `kicad-review`, `kicad-library`)
 - **Projetos do Usuário**: Salvar sempre em `Projetos/`

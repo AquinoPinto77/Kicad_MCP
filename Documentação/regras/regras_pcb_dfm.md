@@ -1,12 +1,13 @@
-# Regras de Engenharia para PCB & DFM (KiCad)
+?# Regras de Engenharia para PCB & DFM (KiCad)
 
 Estas regras guiam os agentes `pcb-layout-engineer`, `pcb-router-engineer`, `pcb-qa-auditor` e `dfm-manufacturing-engineer`.
 
 ## 1. Regras Gerais de Fabricação (Padrão Seguro JLCPCB / Fábricas Comuns)
+
 Salvo especificação de processo HDI/avançado, adotar limites conservadores para garantir alto rendimento e baixo custo:
 
 | Parâmetro | Mínimo Absoluto (2-4 camadas padrão) | Recomendado (Segurança DFM) |
-|---|---|---|
+| --- | --- | --- |
 | Largura de trilha (sinal) | `0.127 mm` (5 mil) | `0.15 mm` – `0.20 mm` (6–8 mil) |
 | Folga entre trilhas (*clearance*) | `0.127 mm` (5 mil) | `0.15 mm` – `0.20 mm` |
 | Via padrão (diâmetro / furo) | `0.45 mm / 0.20 mm` | `0.60 mm / 0.30 mm` (ou `0.75/0.40`) |
@@ -16,6 +17,7 @@ Salvo especificação de processo HDI/avançado, adotar limites conservadores pa
 | Folga zona de cobre (`zone_clearance`) | `0.20 mm` | `0.25 mm` – `0.30 mm` |
 
 > **Limites Oficiais JLCPCB (`1 oz`)**:
+>
 > - **1–2 camadas**: trilha/folga mín. `0.10 mm` (4 mil), annular ring rec. `≥ 0.25 mm` (mín. `0.18 mm`).
 > - **4+ camadas**: trilha/folga mín. `0.09 mm` (3.5 mil), annular ring rec. `≥ 0.20 mm` (mín. `0.15 mm`).
 > - **2 oz cobre**: mín. `0.16 mm` (2L) / `0.15 mm` (4+L).
@@ -23,6 +25,7 @@ Salvo especificação de processo HDI/avançado, adotar limites conservadores pa
 > - **Referência Olimex (`A64-OLinuXino` Rev H)**: Em placa de 6 camadas, usou `trace_min = 0.1066 mm`, `zone_clearance = 0.254 mm` e vias `0.45/0.3` até `0.9/0.6`. Para placas de estudo/freelance de 2 ou 4 camadas, manter os valores **Recomendados** (`>= 0.15 mm`, via `0.60/0.30 mm`) garante rendimento máximo sem custo extra.
 
 ## 2. Stackup Recomendado
+
 - **2 Camadas**: `F.Cu` (Sinais + Alimentação roteada) / `B.Cu` (Plano de `GND` o mais contínuo possível + cruzamentos curtos).
 - **4 Camadas (Padrão Moderno para MCU/USB/RF)**:
   - `F.Cu`: Sinais + componentes principais
@@ -31,6 +34,7 @@ Salvo especificação de processo HDI/avançado, adotar limites conservadores pa
   - `B.Cu`: Sinais secundários / retorno
 
 ## 3. Posicionamento (*Placement*)
+
 - **Ordem de prioridade**:
   1. Borda da placa (`Edge.Cuts`) e furos de fixação (*mounting holes*) com folga mecânica.
   2. Conectores externos (USB, alimentação, headers, antenas) ancorados nas bordas corretas.
@@ -41,6 +45,7 @@ Salvo especificação de processo HDI/avançado, adotar limites conservadores pa
 - **Sem sobreposição de Courtyards**: Zero colisão entre `F.CrtYd` / `B.CrtYd` de footprints.
 
 ## 4. Roteamento (*Routing*)
+
 - **Ângulos**: Apenas `45°` (nunca `90°` agudos em trilhas de sinal ou alta frequência).
 - **Ordem de roteamento**:
   1. Pares diferenciais (USB, Ethernet, HDMI, MIPI) — roteamento acoplado, mesmo comprimento e sobre plano de referência contínuo.
@@ -51,10 +56,12 @@ Salvo especificação de processo HDI/avançado, adotar limites conservadores pa
 - **Vias de costura (*GND stitching vias*)**: Adicionar vias ligando planos de `GND` em regiões de retorno de sinal, perto de conectores e ao redor de blocos RF.
 
 ## 5. Zonas de Cobre, Serigrafia e Máscara
+
 - **Zonas preenchidas**: Sempre executar `refill_zones` antes do DRC final e exportação. Remover ilhas isoladas (*dead copper*) se não forem conectadas a `GND`.
 - **Serigrafia (`Silkscreen`)**:
   - Nenhum texto (`F.SilkS` / `B.SilkS`) sobre pads expostos ou furos.
   - Identificar claramente polaridade de diodos/capacitores, pino 1 de CIs/conectores, pinagem de headers (ex.: `TX`, `RX`, `GND`, `3V3`), nome e revisão da placa.
 
 ## 6. Gate de Saída (Obrigatório)
+
 - **DRC = 0 erros** via `kicad-cli` (incluindo *unconnected items* = 0 e *schematic parity* = OK).

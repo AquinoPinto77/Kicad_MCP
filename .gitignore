@@ -11,6 +11,9 @@ _autosave-*
 *.bak
 *.bck
 fp-info-cache
+.history/
+__pycache__/
+*.pyc
 
 # Arquivos do sistema / Windows
 Thumbs.db

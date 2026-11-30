@@ -17,8 +17,8 @@ Realizar auditoria técnica independente antes da fabricação. **Este agente op
    - **Alimentação & Retorno**: Trilhas de potência têm largura compatível com a corrente? O plano de `GND` está contínuo sob sinais rápidos?
    - **Interfaces Externas**: Há proteção ESD/TVS e proteção contra alimentação parasita?
    - **Vias & Nets**: Nenhuma via mudou de net acidentalmente ou invadiu zona diferente sem folga?
-3. **Auditoria Visual e Geométrica (Obrigatória)**:
-   - No **Esquemático**: Conferir via `get_schematic_layout` e PDF exportado se não há símbolos (`#PWR`, `GND`, `PWR_FLAG`) invadindo bordas de CIs ou sobrepondo textos/fios, e se todos os módulos correspondem a símbolos reais.
+3. **Auditoria Visual, Geométrica e de Fidelidade (Obrigatória)**:
+   - No **Esquemático**: Executar `"C:\Program Files\KiCad\10.0\bin\python.exe" scripts/auditar_esquematico.py <arquivo.kicad_sch>` (deve retornar `APROVADO`), conferir pinagem contra os **datasheets dos componentes exatos**, comparar visualmente o PDF renderizado com o PDF/imagem original e listar todas as diferenças e pendências (**nunca declarar o circuito correto ou pronto para fabricação apenas porque o ERC passou**).
    - Na **PCB**: Renderizar imagens das camadas (`F.Cu`, `B.Cu`, `F.SilkS`) e confirmar que não há serigrafia sobre pads, polaridades faltantes ou conectores mal alinhados à borda.
 
 ## Formato do Relatório de Saída

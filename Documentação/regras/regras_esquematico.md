@@ -39,3 +39,22 @@ Estas regras são **obrigatórias** para o agente `schematic-architect` e audita
 ## 5. Gate de Saída (Obrigatório)
 - **ERC = 0 erros** via `kicad-cli` (ou tool `run_erc`).
 - Avisos (*warnings*) residuais devem ser justificados explicitamente antes de sincronizar para a PCB.
+
+## 6. Protocolo Obrigatório de Reconstrução a partir de PDF ou Imagem
+Sempre que um esquemático for fornecido por **PDF ou imagem** para reconstrução no KiCad:
+1. **Etapa 1 — Transcrição antes de desenhar (PROIBIDO desenhar ou inventar conexões antes da aprovação)**:
+   - Se for imagem, rodar primeiro `scripts/recortar_imagem.ps1` para ampliar os blocos.
+   - Produzir:
+     1. **Lista de componentes**: referência, valor ou código, tipo e página.
+     2. **Tabela de conexões em CSV** (`tabela_conexoes.csv` na pasta do projeto): colunas `Componente,Valor_Codigo,Pino,Nome_Pino,Rede_ou_Destino,Status,Observacao_Usuario` para edição/conferência direta do usuário.
+     3. **Lista de alimentação, terra, junções, cruzamentos e pinos sem conexão**.
+     4. **Lista de trechos duvidosos ou ilegíveis**, com página e localização aproximada.
+   - Marcar cada conclusão como **`CONFIRMADA`**, **`DÚVIDA`** ou **`ILEGÍVEL`**.
+   - **Não** deduzir conexão apenas por ser comum; **não** inventar números de pinos ou valores; se não der para distinguir cruzamento de junção, **perguntar antes de continuar**.
+   - **Parar e aguardar conferência/aprovação do usuário** antes de recriar no KiCad.
+2. **Etapa 2 — Reconstrução e Validação Pós-Aprovação**:
+   - Recriar o esquemático no KiCad fielmente.
+   - Conferir os pinos com os **datasheets dos componentes exatos**.
+   - Rodar `ERC` (`run_erc`) + `scripts/auditar_esquematico.py`.
+   - Exportar PDF/imagem e **comparar visualmente** o esquemático renderizado com o PDF/imagem original.
+   - Listar todas as diferenças e pendências; **nunca declarar o circuito correto ou pronto para fabricação apenas porque o ERC passou**.
